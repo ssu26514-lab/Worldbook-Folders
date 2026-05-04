@@ -1,0 +1,57 @@
+/* 文件夹容器 */
+.wb-folder {
+    border: 1px solid var(--SmartThemeBorderColor);
+    border-radius: 5px;
+    margin: 5px 0;
+    background: var(--SmartThemeBlurTintColor);
+}
+
+.wb-folder-header {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    cursor: pointer;
+    gap: 8px;
+    font-weight: bold;
+}
+
+.wb-folder-header:hover {
+    background: var(--SmartThemeQuoteColor);
+}
+
+.wb-folder-content {
+    padding: 0 10px 10px 10px;
+}
+
+.wb-folder-content.collapsed {
+    display: none;
+}
+
+.wb-folder-toggle {
+    transition: transform 0.2s;
+}
+
+.wb-folder-toggle.collapsed {
+    transform: rotate(-90deg);
+}
+
+/* 新建文件夹按钮 */
+#wb-create-folder-btn {
+    margin: 5px;
+}
+
+/* 条目选择模式 */
+.wb-entry-checkbox {
+    margin-right: 8px;
+}
+
+.wb-folder-actions {
+    margin-left: auto;
+    display: flex;
+    gap: 5px;
+}
+
+/* 移动到文件夹的下拉菜单 */
+#wb-move-to-folder {
+    margin: 5px;
+}
